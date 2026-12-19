@@ -1,5 +1,5 @@
 import java.util.*;
-public class Calculator {
+public class Calculatortester {
     public float add(float a, float b) {
         return a + b;
     }
@@ -31,7 +31,7 @@ public class Calculator {
         try {
             
        
-       Calculator calculator = new Calculator();
+       Calculatortester calculator = new Calculatortester();
 
        Scanner sc = new Scanner(System.in);
        System.out.println("Enter first number: ");
