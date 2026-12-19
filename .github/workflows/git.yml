@@ -15,5 +15,5 @@ jobs:
         distribution: 'temurin'
     - name: Build and run
       run: |
-        javac Calculatortester.java
-        java Calculator
+        javac Calculator.java Calculatortester.java
+        java Calculator.java
