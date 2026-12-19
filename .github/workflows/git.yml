@@ -16,4 +16,4 @@ jobs:
     - name: Build and run
       run: |
         javac Calculatortester.java
-        java Calculator.java
+        java Calculatortester.java
